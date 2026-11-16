@@ -2,7 +2,7 @@
 
 I design and build AR apps, learning tools and AI features, from first idea to something you can use.
 
-**Portfolio:** [portfolio-site-seven-vert-74.vercel.app](https://portfolio-site-seven-vert-74.vercel.app)
+**Portfolio:** [dinaali.com](https://dinaali.com)
 
 ### Favorites
 
