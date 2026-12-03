@@ -7,7 +7,7 @@ I design and build AR apps, learning tools and AI features, from first idea to s
 ### Favorites
 
 - **[HĪRO](https://plant.pet)**: point your phone at a plant and a squad of tiny heroes tells you how to help it. ([Lens code](https://github.com/hellodina/HIRO))
-- **[Pop-Up Garden](https://github.com/hellodina/pop-up-garden)**: a garden planner where a ladybug coaches you on what grows well together.
+- **[Poppy](https://dinaali.com/poppy)**: a garden planner where a ladybug coaches you on what grows well together. ([code](https://github.com/hellodina/pop-up-garden))
 
 ### Smaller builds
 
